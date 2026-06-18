@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 # Customize thumbnail look here (RGB 0–255 for colors)
 BACKGROUND_COLOR = (0, 0, 0)
-TEXT_COLOR = (210, 140, 25)
+TEXT_COLOR = (255, 255, 255)
 FONT_PATHS = [
     "/System/Library/Fonts/Helvetica.ttc",
     "/System/Library/Fonts/Supplemental/Arial.ttf",
